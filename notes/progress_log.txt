@@ -1,0 +1,14 @@
+Day 1: environment setup complete
+commitment days:300 days
+Daily study time : 5:00-6:30 or earlier
+
+Day 2: command line interface commands
+study time : 5:30-6:38
+
+day 3: conditionals in c
+study time:8:00-9:30
+date : 23/2/2026
+
+day 4: operators, data types in c
+study time: 11:00-
+date : 2/3/2026
